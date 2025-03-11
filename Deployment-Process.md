@@ -1,8 +1,8 @@
 # App Changes
 
-Changes to the webapp (including the sidekiq container) are deployed by GitHub actions:
+Changes to the webapp (including the sidekiq container) are deployed by GitHub actions
 
-## Staging
+## Staging
 
 Deploying to staging is done via the [`deploy-aws-staging.yml` GitHub actions workflow](https://github.com/communitiesuk/ukraine-sponsor-resettlement/blob/master/.github/workflows/deploy-aws-staging.yml)
 
@@ -36,6 +36,6 @@ Changes to the app infrastructure are deployed by terraform through AWS CodePipe
 * There is another manual approval step
 * Then, the pipeline `terraform apply`s the changes to production
 
-## CI Infrastructure
+## CI Infrastructure
 
 Changes to the above terraform pipeline and the development account is controlled by the terraform code in the `dev-ci` directory in the terraform-scripts repo. You must manually plann and apply these with terraform after assuming the `Developer` role in the development/CI AWS account.
