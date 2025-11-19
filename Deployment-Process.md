@@ -17,6 +17,7 @@ Deploying to staging is done via the [`deploy-aws-staging.yml` GitHub actions wo
 ## Production
 
 Changes are only deployed to production when the [`deploy-aws-production.yml` workflow](https://github.com/communitiesuk/ukraine-sponsor-resettlement/blob/master/.github/workflows/deploy-aws-production.yml) is manually run. When this workflow runs, it:
+* Click on 'run workflow', in the pop-up window make sure the branch is set to master and enter 'master' in the text box
 * Requires approval from a member of the managed service team (the workflow is paused until this is given)
 * Builds the container image
 * Pushes the container image to the ECR repo in the production account under the `latest` tag
